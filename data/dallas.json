@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T06:13:32.657Z",
+  "generatedAt": "2026-11-30T07:13:33.255Z",
   "timezone": "America/Chicago",
   "metricLabel": "SRA",
   "week1Monday": "2026-06-29",
@@ -1304,7 +1304,7 @@
         "3": 0,
         "4": 0,
         "5": 0,
-        "6": 1,
+        "6": 0,
         "7": 2,
         "8": 1,
         "9": 2,
@@ -1381,14 +1381,14 @@
         {
           "name": "Ruben Briones",
           "id": "578328",
-          "totalSRA": 1,
+          "totalSRA": 0,
           "weekly": {
             "1": 0,
             "2": 0,
             "3": 0,
             "4": 0,
             "5": 0,
-            "6": 1,
+            "6": 0,
             "7": 0,
             "8": 0,
             "9": 0,
@@ -1421,7 +1421,7 @@
           }
         }
       ],
-      "seasonTotal": 12
+      "seasonTotal": 11
     },
     {
       "name": "Waco",
