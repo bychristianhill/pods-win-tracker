@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T18:13:32.736Z",
+  "generatedAt": "2026-12-01T19:13:32.767Z",
   "timezone": "America/Chicago",
   "metricLabel": "SRA",
   "week1Monday": "2026-06-29",
@@ -287,7 +287,7 @@
         "4": 0,
         "5": 0,
         "6": 0,
-        "7": 9,
+        "7": 8,
         "8": 18,
         "9": 15,
         "10": 7,
@@ -300,7 +300,7 @@
         {
           "name": "Tyler Lange",
           "id": "564554",
-          "totalSRA": 9,
+          "totalSRA": 8,
           "weekly": {
             "1": 0,
             "2": 0,
@@ -308,7 +308,7 @@
             "4": 0,
             "5": 0,
             "6": 0,
-            "7": 2,
+            "7": 1,
             "8": 1,
             "9": 1,
             "10": 2,
@@ -571,7 +571,7 @@
           }
         }
       ],
-      "seasonTotal": 87
+      "seasonTotal": 86
     },
     {
       "name": "Market Leaders",
