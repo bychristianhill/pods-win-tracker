@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T06:13:32.729Z",
+  "generatedAt": "2026-12-22T07:13:32.788Z",
   "timezone": "America/Chicago",
   "metricLabel": "SRA",
   "week1Monday": "2026-06-29",
@@ -288,7 +288,7 @@
         "5": 0,
         "6": 0,
         "7": 0,
-        "8": 17,
+        "8": 16,
         "9": 15,
         "10": 7,
         "11": 18,
@@ -342,7 +342,7 @@
         {
           "name": "Carter Glass",
           "id": "565713",
-          "totalSRA": 6,
+          "totalSRA": 5,
           "weekly": {
             "1": 0,
             "2": 0,
@@ -351,7 +351,7 @@
             "5": 0,
             "6": 0,
             "7": 0,
-            "8": 4,
+            "8": 3,
             "9": 1,
             "10": 0,
             "11": 0,
@@ -571,7 +571,7 @@
           }
         }
       ],
-      "seasonTotal": 77
+      "seasonTotal": 76
     },
     {
       "name": "Market Leaders",
