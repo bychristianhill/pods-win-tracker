@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T06:13:35.246Z",
+  "generatedAt": "2026-12-29T07:13:34.800Z",
   "timezone": "America/Chicago",
   "metricLabel": "SRA",
   "week1Monday": "2026-06-29",
@@ -321,7 +321,7 @@
         {
           "name": "Alex Hepworth",
           "id": "566245",
-          "totalSRA": 1,
+          "totalSRA": 2,
           "weekly": {
             "1": 0,
             "2": 0,
@@ -330,7 +330,7 @@
             "5": 0,
             "6": 0,
             "7": 0,
-            "8": 0,
+            "8": 1,
             "9": 1,
             "10": 0,
             "11": 0,
@@ -510,7 +510,7 @@
         {
           "name": "Daniel Snow",
           "id": null,
-          "totalSRA": 14,
+          "totalSRA": 13,
           "weekly": {
             "1": 0,
             "2": 0,
@@ -519,7 +519,7 @@
             "5": 0,
             "6": 0,
             "7": 0,
-            "8": 2,
+            "8": 1,
             "9": 3,
             "10": 2,
             "11": 3,
